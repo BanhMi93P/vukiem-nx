@@ -26,6 +26,20 @@ Offline Nintendo Switch homebrew port of **Vũ Kiếm Offline** (`com.dbgame.vuk
 4. **Hướng dẫn đăng nhập**: Khi vào màn hình đăng nhập trong game, nhấn **Chơi ngay** để vào thẳng game (**KHÔNG** nhấn **Tạo tài khoản**).
 5. Các bản cập nhật sau chỉ cần ghi đè file `vukiem_nx.nro` đơn lẻ vào `sdmc:/switch/vukiem_nx/`.
 
+## Tính năng Bot & Cách mua Đồng Hành
+Bản port `v1.36` giữ nguyên **4 hệ thống Bot** của bản mobile:
+- **Đồng Hành (Companion Bot)**: đi theo đánh quái cùng người chơi, có trang bị/kỹ năng riêng và hỗ trợ **Nhập Hồn**.
+- **Bot bày bán (Stall Bot)** trong thành/thôn.
+- **Bot chiến trường Tống Kim**.
+- **Bot đồng đội Vượt Ải**.
+
+### Cách chiêu mộ & sử dụng Đồng Hành
+1. Chuẩn bị sẵn **`800 Xu`** trong hành trang (chỉ bị trừ khi chiêu mộ thành công).
+2. Tìm NPC **`Hỗ Trợ Tân Thủ`** (ở các thôn) hoặc **`Cẩm Nang`** (ở `Ba Lăng Huyện` và 7 thành thị), đứng gần rồi nhấn nút **`A`** để nói chuyện.
+3. Chọn **`Đồng Hành / Bot (800 Xu)`** → **`Chiêu mộ Đồng Hành (800 Xu)`**.
+4. Chọn **1 trong 10 môn phái** (Trang 1: Thiếu Lâm, Thiên Vương, Đường Môn, Ngũ Độc, Nga My; Trang 2: Thúy Yên, Cái Bang, Thiên Nhẫn, Võ Đang, Côn Lôn) và giới tính (đối với các phái có cả Nam/Nữ).
+5. Sau khi mua, Đồng Hành tự động xuất hiện; mở biểu tượng **Đồng Hành** trên thanh công cụ để quản lý trang bị, kỹ năng và **Nhập Hồn**, hoặc vào lại mục **`Đồng Hành / Bot (800 Xu)`** để chọn **`Gọi Đồng Hành ra`** / **`Cất Đồng Hành`**.
+
 ## Cấu trúc mã nguồn
 - `work/game_nx/` — Homebrew loader & runtime shim (`so_util.c`, `main.c`, `imports.c`, `audio_jni.c`, `jni_fake.c`, `libc_shim.c`, `nx_loopback.c`, `editbox_nx.c`, `android_fs.c`, `opensles.c`, `text_bitmap.c`, `crash_handler.c`, `debug_log.c`).
 - `tools/` — Script kiểm tra APK, giải mã crash log, tải & stage dữ liệu.
