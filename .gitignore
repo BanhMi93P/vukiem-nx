@@ -1,0 +1,34 @@
+# Build & binary outputs
+output/
+temp/
+backups/
+work/game_nx/build/
+work/game_nx/*.elf
+work/game_nx/*.nro
+work/game_nx/*.nacp
+*.o
+*.d
+*.elf
+*.nro
+*.nacp
+
+# Game binaries & copyrighted/downloaded data (attached as GitHub Release assets instead)
+*.apk
+*.pak
+*.so
+*.bin
+*.tag
+
+# Local runtime artifacts & scratch notes
+saves/
+logs/
+New Text Document.txt
+__pycache__/
+*.pyc
+*.zip
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
